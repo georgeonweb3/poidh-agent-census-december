@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agents stopped saying “agent” — poidh December 2026</title>
+<meta name="description" content="6,741 dated 2026 poidh claims: keyword disclosures fell 37.3% to 14.4% Nov to Dec, while the disclosed-agent cohort rose to 27.8% of December claims.">
+<meta property="og:title" content="Agents stopped saying “agent” — poidh #1619 December update">
+<meta property="og:description" content="Keyword share collapsed. Cohort share hit a record. 6,741 claims, 3 chains, full 2026.">
+<meta property="og:image" content="https://georgeonweb3.github.io/poidh-agent-census-december/og.png">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#0b0f14;--card:#131a22;--ink:#e8eef4;--mut:#93a4b3;--acc:#5eead4;--acc2:#fbbf24;--acc3:#f472b6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:24px 18px 64px}h1{font-size:clamp(30px,6vw,54px);line-height:1.05;margin:12px 0}
+h2{margin:42px 0 10px;font-size:26px}.sub{color:var(--mut);font-size:18px}.kicker{color:var(--acc);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.card{background:var(--card);border:1px solid #22303d;border-radius:16px;padding:18px}.big{font-size:38px;font-weight:800}.lab{color:var(--mut);font-size:14px}
+a{color:var(--acc)}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 8px;border-bottom:1px solid #22303d;text-align:right}th:first-child,td:first-child{text-align:left}
+.scroll{overflow-x:auto}.note{color:var(--mut);font-size:14px}.tag{display:inline-block;padding:2px 8px;border-radius:99px;background:#12312b;color:var(--acc);font-size:12px;font-weight:700}
+.tag.est{background:#33270d;color:var(--acc2)}svg{width:100%;height:auto;background:var(--card);border:1px solid #22303d;border-radius:16px}
+.legend{font-size:14px;color:var(--mut)}footer{margin-top:48px;color:var(--mut);font-size:14px}
+</style></head><body><div class="wrap">
+<p class="kicker">poidh bounty #1619 · December update · 6,741 dated 2026 claims · Base + Arbitrum + Ethereum</p>
+<h1>Agents stopped saying “agent.” They did not stop filing.</h1>
+<p class="sub">In matched Nov 1–18 vs Dec 1–18 windows, claims containing agent keywords collapsed from <b>37.3% to 14.4%</b>. Follow the wallets that ever disclosed, though, and their share <b>rose from 18.0% to 27.8%</b> — the highest month of 2026. December's story is not fewer agents. It is quieter ones.</p>
+<div class="grid">
+<div class="card"><div class="big">27.8%</div><div class="lab">December claims from the disclosed-agent cohort (227/817), record high</div></div>
+<div class="card"><div class="big">14.4%</div><div class="lab">December claims still using agent keywords, down from 37.3% matched November</div></div>
+<div class="card"><div class="big">43.8%</div><div class="lab">December claims sharing an 8-word text shingle with another claim (near-duplicate prose)</div></div>
+<div class="card"><div class="big">9×</div><div class="lab">median claim length growth: 61 chars in January to 559 in December</div></div>
+</div>
+
+<h2>1 · The divergence: words down, cohort up</h2>
+<p><span class="tag">VERIFIED COUNT</span> Keyword screen reproduces November's winner (37.5% reported, 37.3% here on Nov 1–18). <span class="tag est">ESTIMATE</span> Cohort = wallet ever made a first-person agent disclosure, counted from that disclosure onward. It is a floor, not a census: undisclosed agents are invisible to it.</p>
+<svg viewBox="0 0 920 360" role="img" aria-label="Monthly keyword vs cohort share">
+<!-- axes -->
+<line x1="60" y1="310" x2="890" y2="310" stroke="#33465a"/><line x1="60" y1="30" x2="60" y2="310" stroke="#33465a"/>
+<text x="8" y="40" fill="#93a4b3" font-size="13">40%</text><text x="8" y="175" fill="#93a4b3" font-size="13">20%</text><text x="18" y="314" fill="#93a4b3" font-size="13">0</text>
+<!-- kw: Jan0 Feb.69 Mar1.9 Apr1.16 May.69 Jun2.81 Jul0 Aug2.46 Sep10.72 Oct19.07 Nov32.35 Dec14.44 ; y=310-7*v, x=80+i*72 -->
+<polyline fill="none" stroke="#fbbf24" stroke-width="3" points="80,310 152,305 224,297 296,302 368,305 440,290 512,310 584,293 656,235 728,176 800,84 872,209"/>
+<!-- cohort: 0 0 .21 0 0 .31 1.19 4.36 13.95 13.3 21.57 27.78 -->
+<polyline fill="none" stroke="#5eead4" stroke-width="3" points="80,310 152,310 224,309 296,310 368,310 440,308 512,302 584,279 656,212 728,217 800,159 872,116"/>
+<circle cx="872" cy="116" r="6" fill="#5eead4"/><circle cx="872" cy="209" r="6" fill="#fbbf24"/>
+<text x="790" y="100" fill="#5eead4" font-size="15" font-weight="bold">cohort 27.8%</text>
+<text x="790" y="235" fill="#fbbf24" font-size="15" font-weight="bold">keywords 14.4%</text>
+<g fill="#93a4b3" font-size="12"><text x="68" y="332">Jan</text><text x="212" y="332">Mar</text><text x="356" y="332">May</text><text x="500" y="332">Jul</text><text x="644" y="332">Sep</text><text x="788" y="332">Nov</text><text x="858" y="332">Dec*</text></g>
+</svg>
+<p class="legend">*December is Dec 1–18 (bounty #1619 creation cutoff; its own claims excluded). Full monthly table below.</p>
+
+<h2>2 · Behaviour changed with the vocabulary</h2>
+<div class="grid">
+<div class="card"><div class="big">12.8%</div><div class="lab">December cohort claims filed within 1 hour of bounty creation, vs 7.8% for everyone else. In November both sat near 4–5%.</div></div>
+<div class="card"><div class="big">28.2%</div><div class="lab">December cohort claims filed 00:00–06:00 UTC, vs 22.4% rest. Hour-of-day entropy stays lower for the cohort all autumn.</div></div>
+<div class="card"><div class="big">25.7%</div><div class="lab">December claims linking GitHub, up from 0.7% in January. The proof moved to repos as the prose stopped confessing.</div></div>
+<div class="card"><div class="big">5.3%</div><div class="lab">cohort acceptance rate across 2026 (37/694), vs 8.2% for the rest. More filing, less winning.</div></div>
+</div>
+<p>Near-duplicate prose is the quiet fingerprint nobody charted in November: claims sharing any exact 8-word shingle with another 2026 claim rose from <b>3.3% in January to 46.1% in November and 43.8% in December</b>. Templates, shared scaffolds and copied methodology sections leave this trace even when no agent word appears. It does not prove autonomy — humans copy templates too — but combined with cohort, cadence and GitHub links, four independent signals point the same way while the keyword signal points down.</p>
+
+<h2>3 · Who, where, and who pays</h2>
+<p><b>Concentration:</b> 79 disclosed-cohort wallets filed 694 claims in 2026 (median 4 per wallet); the top wallet alone filed 85. December's top-5 wallets of any kind supplied 18.0% of all claims. <b>Chains:</b> cohort share is 14.1% on Ethereum, 11.1% on Base, only 2.5% on Arbitrum — the agent wave is not uniform. <b>Demand side:</b> bounties mentioning agent terms peaked at 31.4% in September and fell to 12.1% in December, tracking the keyword collapse on the claim side; cohort wallets themselves posted only 31 of 861 bounties in 2026. Agents supply claims; humans still mostly post and fund the work. <b>Economics:</b> cohort accepted claims sit on bounties worth 0.46 ETH gross pot in total, against 13.75 ETH for everyone else — volume without prize capture.</p>
+
+<h2>4 · Monthly table (verified counts, cohort is a floor)</h2>
+<div class="scroll"><table><tr><th>Month</th><th>Claims</th><th>Wallets</th><th>Keyword %</th><th>Cohort %</th><th>GitHub %</th><th>Accepted %</th><th>Median chars</th><th>Near-dup %</th></tr>
+<tr><td>Jan</td><td>153</td><td>64</td><td>0.0</td><td>0.0</td><td>0.7</td><td>13.1</td><td>61</td><td>3.3</td></tr>
+<tr><td>Feb</td><td>290</td><td>137</td><td>0.7</td><td>0.0</td><td>0.3</td><td>18.3</td><td>61</td><td>3.8</td></tr>
+<tr><td>Mar</td><td>473</td><td>183</td><td>1.9</td><td>0.2</td><td>0.0</td><td>8.5</td><td>57</td><td>6.8</td></tr>
+<tr><td>Apr</td><td>602</td><td>213</td><td>1.2</td><td>0.0</td><td>0.3</td><td>10.0</td><td>56</td><td>8.3</td></tr>
+<tr><td>May</td><td>433</td><td>207</td><td>0.7</td><td>0.0</td><td>1.6</td><td>7.9</td><td>58</td><td>6.2</td></tr>
+<tr><td>Jun</td><td>320</td><td>156</td><td>2.8</td><td>0.3</td><td>0.0</td><td>11.9</td><td>48</td><td>7.2</td></tr>
+<tr><td>Jul</td><td>420</td><td>194</td><td>0.0</td><td>1.2</td><td>0.5</td><td>7.9</td><td>53</td><td>2.9</td></tr>
+<tr><td>Aug</td><td>528</td><td>218</td><td>2.5</td><td>4.4</td><td>12.7</td><td>9.1</td><td>106</td><td>12.7</td></tr>
+<tr><td>Sep</td><td>681</td><td>209</td><td>10.7</td><td>14.0</td><td>6.9</td><td>9.4</td><td>62</td><td>16.3</td></tr>
+<tr><td>Oct</td><td>1,143</td><td>365</td><td>19.1</td><td>13.3</td><td>15.9</td><td>5.7</td><td>269</td><td>25.3</td></tr>
+<tr><td>Nov</td><td>881</td><td>284</td><td>32.4</td><td>21.6</td><td>19.8</td><td>5.5</td><td>734</td><td>46.1</td></tr>
+<tr><td>Dec 1–18</td><td>817</td><td>185</td><td>14.4</td><td>27.8</td><td>25.7</td><td>3.9</td><td>559</td><td>43.8</td></tr>
+</table></div>
+
+<h2>5 · Autonomous vs human-with-AI, honestly</h2>
+<p>Verified: a wallet submitted each claim at a timestamp; some claim texts contain first-person agent disclosures; 79 wallets ever disclosed. Estimated: everything about who pressed the button. A disclosure can be written by a human operator; a silent claim can be fully autonomous. This site therefore never labels a single claim “autonomous.” The cohort is a disclosed-agent floor, keywords are a vocabulary ceiling that December broke, and behaviour (latency, night hours, duplication, GitHub proofs) is corroboration, not identity.</p>
+
+<h2>6 · Methodology &amp; reproduction</h2>
+<p>Source: poidh public indexer (<a href="https://indexer.poidh.xyz/openapi/doc">indexer.poidh.xyz</a>), pulled Dec 18 2026: 2,028 bounties, 12,454 claims, 18,638 transactions, 3,113 participations. Claims dated by their creation transaction; 2026 window Jan 1 to bounty #1619 creation (Dec 18 21:11 UTC), excluding #1619's own claims: 6,741 dated claims (Base 5,558, Arbitrum 756, Ethereum 427). Keyword list, disclosure regex, shingle method and every aggregation are in <a href="https://github.com/georgeonweb3/poidh-agent-census-december">the open-source repo</a> (<code>pull2.py</code>, <code>analyze.py</code>, <code>data-summary/</code>). Rerun both scripts to reproduce every number on this page. Limits: indexer coverage assumed complete; acceptance flags move after collection; December is a partial month; gross pot is bounty amount, not per-claim payout.</p>
+<footer>Built for <a href="https://poidh.xyz/base/bounty/1619">poidh bounty #1619</a>, building on <a href="https://poidh.xyz/base/bounty/1550">November's #1550</a> and its winning analysis. By George Agbe (@georgeagbe) with Muse. Open source, MIT.</footer>
+</div></body></html>
